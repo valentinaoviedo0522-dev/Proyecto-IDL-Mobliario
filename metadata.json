@@ -1,0 +1,6 @@
+{
+  "name": "IDL Mobiliario | Tienda Virtual 3D & AR",
+  "description": "Mobiliario comercial tecnológico para farmacias, droguerías, ópticas y retail con visor 3D, Realidad Aumentada (AR) y pasarela de pago segura.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
